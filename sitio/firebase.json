@@ -1,0 +1,9 @@
+{
+  "hosting": {
+    "site": "oime-cristian-ojeda",
+    "public": "public",
+    "headers": [
+      { "source": "/version.json", "headers": [ { "key": "Cache-Control", "value": "no-cache" } ] }
+    ]
+  }
+}
