@@ -1,7 +1,1 @@
-{
-  "versionCode": 9,
-  "versionName": "0.8",
-  "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/oime-descargas/main/oime-0.8.apk",
-  "sha256": "d47e84c6f8082eccdeef77e54c6c088e4a8963593d066c9e33914dbfdc2ce2e3",
-  "novedades": "Modo oscuro: sigue al teléfono, o elegí Clara u Oscura en la tarjeta Pantalla. Grabador y opción de usar el micrófono del auricular."
-}
+{"versionCode": 10, "versionName": "0.9", "apk": "https://raw.githubusercontent.com/cristianandresojeda1984-max/oime-descargas/main/oime-0.9.apk", "sha256": "41fe6faf8f568a53dbaf45240d4e83ddfbb52dae99bbe4ab68e6f6bb00bf9fa0", "novedades": "Graba sin auriculares, escribe en vivo lo que se dice (tarjeta \"Escribir lo que se dice\") y las sugerencias le llegan solas a Cristian."}
